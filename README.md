@@ -1,2 +1,5 @@
-# little-duck-bridge-releases
-Public releases for the Little Duck camera and UniFi Protect bridge. Download the bridge kit and update feed from Releases.
+# Little Duck Bridge
+
+The Little Duck Bridge connects a home camera and UniFi Protect alarms to paired Little Duck phones. The kit includes the Synology home bridge, the public coordinator and setup instructions.
+
+[Download the latest bridge release](https://github.com/VincePimentel/little-duck-bridge-releases/releases/latest) · [Little Duck for Android](https://github.com/VincePimentel/little-duck-releases/releases/latest)
